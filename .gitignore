@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# SQLite database
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+
+# Build files
+client/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
